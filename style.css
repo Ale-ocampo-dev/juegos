@@ -1,0 +1,329 @@
+body {
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    text-align: center;
+    font-size: 50px;
+}
+
+.intro {
+    text-align: center;
+    font-size: 20px;
+}
+
+a {
+    margin: 20px;
+    padding: 70px;
+    font-size: 20px;
+}
+
+img {
+    position: relative;
+    width: 400px;
+    height: 300px;
+    margin: 20px;
+}
+
+h3 {
+    display: inline;
+    margin: 20px;
+    vertical-align: top;
+}
+
+.descripcion {
+    width: 550px;
+}
+
+.video {
+    align-content: end;
+}
+
+.inicio {
+    text-align: center;
+    position: sticky;
+    top: 0px;
+    padding-top: 10px;
+    padding-bottom: 15px;
+    z-index: 1;
+}
+
+/*--- INICIO---*/
+.a-inicio {
+    color: aquamarine;
+    font-size: 28px;
+    -webkit-text-stroke: 1px black;
+}
+
+.f-inicio {
+    font-size: 25px;
+}
+
+.h1-i {
+    font-size: 80px;
+}
+
+.h2-i {
+    font-size: 50px;
+}
+
+.h3-i {
+    font-size: 40px;
+}
+
+.t-inicio {
+    color: gold;
+    -webkit-text-stroke: 0.5px black;
+}
+
+.i-estilo {
+    font-family: 'Mega Jaya', sans-serif
+}
+
+/*---TERROR---*/
+.a-terror {
+    color: aliceblue;
+    font-size: 40px;
+    -webkit-text-stroke: 1px black;
+}
+
+.f-terror {
+    color: black;
+    font-size: 27px;
+}
+
+.h1-t {
+    font-size: 100px;
+}
+
+.h2-t {
+    font-size: 80px;
+}
+
+.h3-t {
+    font-size: 40px;
+}
+
+.h1-t,
+.h2-t,
+.h3-t {
+    color: #D4200B;
+    -webkit-text-stroke: 0.5px black
+}
+
+.t-estilo {
+    font-family: 'Sinister Sunday', sans-serif;
+}
+
+.d-terror {
+    padding-right: 100px;
+}
+
+/**---ACCION---**/
+.a-accion {
+    color: #F98F00;
+    font-size: 25px;
+    -webkit-text-stroke: 2px black;
+}
+
+.f-accion {
+    color: black;
+    font-size: 25px;
+}
+
+.h1-a {
+    font-size: 80px;
+}
+
+.h2-a {
+    font-size: 50px;
+}
+
+.h3-a {
+    font-size: 40px;
+}
+
+.h1-a,
+.h2-a,
+.h3-a {
+    color: blue;
+    -webkit-text-stroke: 0.5px black;
+}
+
+.a-letra {
+    font-family: 'Rhythm Block', sans-serif;
+}
+
+/*---AVENTURA---*/
+.a-ave {
+    color: #FA5AE4;
+    -webkit-text-stroke: 1px black;
+    font-size: 23px;
+}
+
+.f-ave {
+    font-size: 25px;
+}
+
+.h1-ave {
+    font-size: 70px;
+}
+
+.h2-ave {
+    font-size: 50px;
+}
+
+.h3-ave {
+    font-size: 35px;
+}
+
+.h1-ave,
+.h2-ave,
+.h3-ave {
+    color: #21FAF8;
+    -webkit-text-stroke: 0.5px black;
+}
+
+.ave-letra {
+    font-family: 'CooperBits', sans-serif;
+}
+
+/*---DEPORTES---*/
+.a-deporte {
+    color: violet;
+    -webkit-text-stroke: 1.5px black;
+    font-size: 30px;
+}
+
+.f-depo {
+    font-size: 24px;
+    -webkit-text-stroke: 1.5px black;
+}
+
+.h1-d {
+    font-size: 80px;
+}
+
+.h2-d {
+    font-size: 40px;
+}
+
+.h3-d {
+    font-size: 30px;
+}
+
+.h1-d,
+.h2-d,
+.h3-d {
+    color: #F98F00;
+    -webkit-text-stroke: 2px black;
+}
+
+/*---RPG---*/
+.a-rpg {
+    font-size: 25px;
+}
+
+.f-rpg {
+    font-size: 24px;
+}
+
+.h1-rpg {
+    color: black;
+    font-size: 70px;
+}
+
+.h2-rpg {
+    font-size: 50px;
+}
+
+.h3-rpg {
+    font-size: 30px;
+}
+
+.rpg-letra {
+    font-family: 'Proclamate Light', sans-serif;
+}
+
+.s-derecha {
+    display: flex;
+    justify-content: space-between;
+    opacity: 1;
+    height: auto;
+}
+
+.s-centro {
+    display: flex;
+    opacity: 1;
+    height: auto
+}
+
+footer {
+    background-color: black;
+    width: 100%;
+    height: 150px;
+}
+
+.pie {
+    color: aliceblue;
+    font-size: 30px;
+}
+
+@media (max-width:800px) {
+    img {
+        width: 200px;
+        height: 150px;
+    }
+
+    a {
+        padding: 0px;
+    }
+
+    .descripcion {
+        width: 550px;
+    }
+
+    .f-inicio,
+    .f-accion,
+    .f-ave,
+    .f-depo,
+    .f-rpg,
+    .f-terror {
+        font-size: 18px;
+    }
+
+    .s-centro,
+    .s-derecha {
+        height: auto;
+    }
+}
+
+@media (max-width:400px) {
+    img {
+        width: 350px;
+        height: 200px;
+    }
+
+    a {
+        padding: 0px;
+        margin: 5px;
+    }
+
+    .inicio {
+        position: relative;
+        display: grid;
+    }
+
+    .s-centro,
+    .s-derecha {
+        height: auto;
+        display: grid;
+    }
+
+    .descripcion {
+        width: 100%;
+    }
+
+}
